@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi Wishes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff512f, #dd2476, #24c6dc, #514a9d);
+            background-size: 400% 400%;
+            animation: gradientBG 10s ease infinite;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 42px;
+            font-weight: 700;
+            color: #dd2476;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .footer {
+            font-size: 16px;
+            font-weight: 600;
+            color: #514a9d;
+        }
+
+        .colors {
+            margin-top: 25px;
+        }
+
+        .colors span {
+            display: inline-block;
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            margin: 5px;
+        }
+
+        .c1 { background: #ff512f; }
+        .c2 { background: #dd2476; }
+        .c3 { background: #24c6dc; }
+        .c4 { background: #514a9d; }
+        .c5 { background: #f9d423; }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🌸 Happy Holi 🌸</h1>
+        <p>
+            Rakesh aur uske family ki aur se
+            <br><br>
+            Aap sabhi ko rangon, khushiyon aur safalta se bhari
+            <strong>Happy Holi!</strong>
+            <br><br>
+            May this festival of colors bring joy, prosperity and positivity into your life.
+        </p>
+
+        <div class="colors">
+            <span class="c1"></span>
+            <span class="c2"></span>
+            <span class="c3"></span>
+            <span class="c4"></span>
+            <span class="c5"></span>
+        </div>
+
+        <div class="footer">
+            With Warm Wishes ❤️<br>
+            Rakesh & Family
+        </div>
+    </div>
+
+</body>
+</html>
